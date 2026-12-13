@@ -1,7 +1,7 @@
-import { and, asc, eq, ilike, inArray, sql } from "drizzle-orm";
+import { and, asc, eq, ilike, inArray, isNull, or, sql } from "drizzle-orm";
 import type { Db } from "@/db/client";
 import type { Allergen, Department, Dislike } from "@/db/enums";
-import { packages, prices, products, recipeIngredients, recipes } from "@/db/schema";
+import { packages, prices, products, recipeIngredients, recipes, stores } from "@/db/schema";
 import type { ProductFacts } from "@/domain/recipe";
 
 export type Product = typeof products.$inferSelect;
@@ -27,11 +27,12 @@ export async function listProducts(db: Db, filter: { q?: string; department?: De
       name: products.name,
       department: products.department,
       packageCount: sql<number>`count(distinct ${packages.id})::int`,
-      priceCount: sql<number>`count(${prices.id})::int`,
+      priceCount: sql<number>`count(${prices.id}) filter (where ${prices.storeId} is null or ${stores.active})::int`,
     })
     .from(products)
     .leftJoin(packages, eq(packages.productId, products.id))
     .leftJoin(prices, eq(prices.packageId, packages.id))
+    .leftJoin(stores, eq(stores.id, prices.storeId))
     .where(conds.length ? and(...conds) : undefined)
     .groupBy(products.id)
     .orderBy(asc(products.name));
@@ -95,7 +96,9 @@ export async function getProductFacts(db: Db, ids: number[]): Promise<ProductFac
     .selectDistinct({ productId: packages.productId })
     .from(prices)
     .innerJoin(packages, eq(packages.id, prices.packageId))
-    .where(inArray(packages.productId, ids));
+    .leftJoin(stores, eq(stores.id, prices.storeId))
+    // Only base prices and prices of active stores count as "has a price".
+    .where(and(inArray(packages.productId, ids), or(isNull(prices.storeId), eq(stores.active, true))));
   const pricedSet = new Set(priced.map((r) => r.productId));
   return rows.map((p) => ({
     id: p.id,

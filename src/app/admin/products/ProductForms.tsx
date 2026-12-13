@@ -2,13 +2,14 @@
 
 import { KeepForm } from "@/app/admin/KeepForm";
 import { useActionState } from "react";
-import { ALLERGENS, DEPARTMENTS, DEPARTMENT_LABELS, DISLIKES, LABELS, ORIGINS, UNITS } from "@/db/enums";
+import { ALLERGENS, DEPARTMENTS, DEPARTMENT_LABELS, DISLIKES, LABELS, ORIGINS, ORIGIN_LABELS, UNITS } from "@/db/enums";
 import {
   deleteProductAction, savePackageAction, saveProductAction,
   type DeleteState, type FormState,
 } from "./actions";
 
 const err = { color: "crimson", fontSize: 12, display: "block" } as const;
+const warn = { color: "darkorange", fontSize: 12 } as const;
 const cap = { display: "block", fontSize: 12 } as const;
 const fmt = (n: number | null | undefined) => (n === null || n === undefined ? "" : String(n).replace(".", ","));
 
@@ -56,7 +57,7 @@ export function ProductForm({ product }: { product?: ProductRow }) {
         <label>
           <span style={cap}>Происхождение</span>
           <select name="origin" defaultValue={product?.origin ?? "plant"}>
-            {ORIGINS.map((o) => <option key={o} value={o}>{LABELS[o]}</option>)}
+            {ORIGINS.map((o) => <option key={o} value={o}>{ORIGIN_LABELS[o]}</option>)}
           </select>
           {e.origin && <span role="alert" style={err}>{e.origin}</span>}
         </label>
@@ -104,6 +105,7 @@ export function ProductForm({ product }: { product?: ProductRow }) {
       <div>
         <button type="submit" disabled={pending}>{product ? "Сохранить" : "Создать"}</button>{" "}
         {state.message && <span role={state.ok ? "status" : "alert"} style={{ color: state.ok ? "green" : "crimson" }}>{state.message}</span>}
+        {state.warning && <span role="alert" style={warn}>{state.warning}</span>}
       </div>
     </KeepForm>
   );
@@ -140,6 +142,7 @@ export function PackageForm({ productId, pkg }: { productId: number; pkg?: Packa
       {state.message && (
         <span role={state.ok ? "status" : "alert"} style={{ alignSelf: "center", color: state.ok ? "green" : "crimson" }}>{state.message}</span>
       )}
+      {state.warning && <span role="alert" style={{ ...warn, alignSelf: "center" }}>{state.warning}</span>}
     </KeepForm>
   );
 }

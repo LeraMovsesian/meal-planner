@@ -104,4 +104,26 @@ describe("product facts / list", () => {
     expect(list).toHaveLength(1);
     expect(list[0]).toMatchObject({ name: "Рис", packageCount: 2, hasPrice: true });
   });
+
+  it("prices of inactive stores do not count as having a price; base and active-store prices do", async () => {
+    const off = await upsertStore(db, { code: "off", name: "Закрыт", priceMultiplier: 1, sortOrder: 1, active: false });
+    const on = await upsertStore(db, { code: "on", name: "Открыт", priceMultiplier: 1, sortOrder: 2, active: true });
+    const a = await saveProduct(db, product("Рис"));
+    const b = await saveProduct(db, product("Гречка"));
+    const c = await saveProduct(db, product("Соль"));
+    const pa = await savePackage(db, pkg(a));
+    const pb = await savePackage(db, pkg(b));
+    const pc = await savePackage(db, pkg(c));
+    await setPrice(db, { packageId: pa, storeId: off.id, priceSom: 100 });
+    await setPrice(db, { packageId: pb, storeId: on.id, priceSom: 100 });
+    await setPrice(db, { packageId: pc, storeId: null, priceSom: 100 });
+    const facts = await getProductFacts(db, [a, b, c]);
+    expect(facts.find((f) => f.id === a)?.hasAnyPrice).toBe(false);
+    expect(facts.find((f) => f.id === b)?.hasAnyPrice).toBe(true);
+    expect(facts.find((f) => f.id === c)?.hasAnyPrice).toBe(true);
+    const list = await listProducts(db);
+    expect(list.find((p) => p.id === a)?.hasPrice).toBe(false);
+    expect(list.find((p) => p.id === b)?.hasPrice).toBe(true);
+    expect(list.find((p) => p.id === c)?.hasPrice).toBe(true);
+  });
 });

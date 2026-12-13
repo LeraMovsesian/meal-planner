@@ -10,7 +10,7 @@ import { recheckRecipes } from "@/db/queries/recipes";
 import { parseNumber } from "@/lib/parse-number";
 import { requireAdmin } from "@/lib/require-admin";
 
-export type FormState = { errors?: Record<string, string>; message?: string; ok?: boolean };
+export type FormState = { errors?: Record<string, string>; message?: string; warning?: string; ok?: boolean };
 
 function collectErrors(error: z.ZodError): Record<string, string> {
   const errors: Record<string, string> = {};
@@ -114,7 +114,7 @@ export async function saveProductAction(_prev: FormState, formData: FormData): P
   revalidatePath("/admin/products");
   if (parsed.data.id === undefined) redirect(`/admin/products/${id}`);
   revalidatePath(`/admin/products/${id}`);
-  return { ok: true, message: recheckFailed ? RECHECK_WARNING : "Сохранено" };
+  return recheckFailed ? { ok: true, warning: RECHECK_WARNING } : { ok: true, message: "Сохранено" };
 }
 
 export type DeleteState = { message?: string; usedIn?: string[] };
@@ -162,7 +162,8 @@ export async function savePackageAction(_prev: FormState, formData: FormData): P
   const recheckFailed = !(await safeRecheck(parsed.data.productId));
   revalidatePath(`/admin/products/${parsed.data.productId}`);
   revalidatePath("/admin/prices");
-  return { ok: true, message: recheckFailed ? RECHECK_WARNING : parsed.data.id !== undefined ? "Сохранено" : "Упаковка добавлена" };
+  const message = parsed.data.id !== undefined ? "Сохранено" : "Упаковка добавлена";
+  return recheckFailed ? { ok: true, warning: RECHECK_WARNING } : { ok: true, message };
 }
 
 export async function deletePackageAction(formData: FormData): Promise<void> {

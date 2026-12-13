@@ -63,8 +63,8 @@ export async function saveRecipeAction(_prev: RecipeFormState, fd: FormData): Pr
   const optionals = new Set(fd.getAll("ing_optional").map(String)); // row indexes
   const rows = prodIds.map((p, i) => ({ p: String(p).trim(), g: String(grams[i] ?? "").trim(), note: String(notes[i] ?? ""), i }));
   // Fully blank rows are dropped; partially filled ones are validated.
-  const ingredients = rows
-    .filter((r) => r.p !== "" || r.g !== "" || r.note.trim() !== "")
+  const keptRows = rows.filter((r) => r.p !== "" || r.g !== "" || r.note.trim() !== "");
+  const ingredients = keptRows
     .map((r) => ({
       productId: r.p === "" ? NaN : Number(r.p),
       gramsPerServing: r.g === "" ? NaN : (parseNumber(r.g) ?? NaN),
@@ -98,7 +98,7 @@ export async function saveRecipeAction(_prev: RecipeFormState, fd: FormData): Pr
     const errors: Record<string, string> = {};
     for (const issue of parsed.error.issues) {
       const key = issue.path[0] === "ingredients" ? "ingredients" : String(issue.path[0]);
-      errors[key] ??= key === "ingredients" ? `Ингредиент ${Number(issue.path[1]) + 1}: ${issue.message}` : issue.message;
+      errors[key] ??= key === "ingredients" ? `Ингредиент ${(keptRows[Number(issue.path[1])]?.i ?? Number(issue.path[1])) + 1}: ${issue.message}` : issue.message;
     }
     if (errors.id) return { message: "Некорректный идентификатор рецепта" };
     return { errors };

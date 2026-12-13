@@ -40,6 +40,18 @@ export const LABELS: Record<string, string> = {
   g: "г", ml: "мл", pcs: "шт",
 };
 
+// Origin labels for the product form (more descriptive than the shared LABELS).
+export const ORIGIN_LABELS: Record<Origin, string> = {
+  meat: "красное мясо (говядина, баранина, конина, свинина)",
+  poultry: "птица",
+  fish: "рыба",
+  seafood: "морепродукты",
+  dairy: "молочное",
+  egg: "яйца",
+  honey: "мёд",
+  plant: "растительное",
+};
+
 // Department-specific labels (the `fish` code means "рыба" as allergen/origin, "рыба и морепродукты" as department).
 export const DEPARTMENT_LABELS: Record<(typeof DEPARTMENTS)[number], string> = {
   meat: "мясо и птица", fish: "рыба и морепродукты", dairy: "молочное и яйца", vegetables: "овощи и зелень",
