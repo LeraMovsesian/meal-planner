@@ -1,0 +1,233 @@
+[
+  {
+    "name": "Ванильный сахар",
+    "unit": "g",
+    "kcal": 387,
+    "protein": 0,
+    "fat": 0,
+    "carbs": 100,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [
+      "sugar"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 169655",
+    "packages": [
+      {
+        "label": "15 г",
+        "amount": 15,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Варенье",
+    "unit": "g",
+    "kcal": 278,
+    "protein": 0.4,
+    "fat": 0.1,
+    "carbs": 67.8,
+    "fiber": 1.1,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [
+      "sugar"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 169641",
+    "packages": [
+      {
+        "label": "400 г",
+        "amount": 400,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Дрожжи сухие",
+    "unit": "g",
+    "kcal": 325,
+    "protein": 40.4,
+    "fat": 7.6,
+    "carbs": 14.3,
+    "fiber": 26.9,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 175043",
+    "packages": [
+      {
+        "label": "11 г",
+        "amount": 11,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "100 г",
+        "amount": 100,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Какао-порошок",
+    "unit": "g",
+    "kcal": 285,
+    "protein": 19.6,
+    "fat": 13.7,
+    "carbs": 20.9,
+    "fiber": 37,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [
+      "caffeine"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 169593",
+    "packages": [
+      {
+        "label": "100 г",
+        "amount": 100,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Крахмал кукурузный",
+    "unit": "g",
+    "kcal": 381,
+    "protein": 0.3,
+    "fat": 0.1,
+    "carbs": 90.4,
+    "fiber": 0.9,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 169698",
+    "packages": [
+      {
+        "label": "200 г",
+        "amount": 200,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Разрыхлитель",
+    "unit": "g",
+    "kcal": 110,
+    "protein": 0,
+    "fat": 0,
+    "carbs": 27.5,
+    "fiber": 0.2,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 172803",
+    "packages": [
+      {
+        "label": "10 г",
+        "amount": 10,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Сода пищевая",
+    "unit": "g",
+    "kcal": 0,
+    "protein": 0,
+    "fat": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 175040",
+    "packages": [
+      {
+        "label": "500 г",
+        "amount": 500,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Шоколад горький",
+    "unit": "g",
+    "kcal": 598,
+    "protein": 7.8,
+    "fat": 42.6,
+    "carbs": 35,
+    "fiber": 10.9,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [
+      "sugar",
+      "caffeine"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 170273",
+    "packages": [
+      {
+        "label": "100 г",
+        "amount": 100,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  }
+]

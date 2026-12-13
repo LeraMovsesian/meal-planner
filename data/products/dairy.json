@@ -1,0 +1,924 @@
+[
+  {
+    "name": "Айран",
+    "unit": "ml",
+    "kcal": 56,
+    "protein": 2.8,
+    "fat": 3.2,
+    "carbs": 4.1,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "маркировка производителя (айран 3,2%)",
+    "packages": [
+      {
+        "label": "900 мл",
+        "amount": 900,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "1 л",
+        "amount": 1000,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Брынза",
+    "unit": "g",
+    "kcal": 265,
+    "protein": 14.2,
+    "fat": 21.5,
+    "carbs": 3.9,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 173420",
+    "packages": [
+      {
+        "label": "250 г",
+        "amount": 250,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Йогурт греческий 2%",
+    "unit": "g",
+    "kcal": 73,
+    "protein": 10,
+    "fat": 1.9,
+    "carbs": 3.9,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 170903",
+    "packages": [
+      {
+        "label": "140 г",
+        "amount": 140,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Каймак",
+    "unit": "g",
+    "kcal": 472,
+    "protein": 2.5,
+    "fat": 50,
+    "carbs": 3,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "маркировка производителя (сливки-каймак 50%)",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Катык",
+    "unit": "ml",
+    "kcal": 59,
+    "protein": 2.9,
+    "fat": 3.2,
+    "carbs": 4.1,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин (простокваша 3,2%)",
+    "packages": [
+      {
+        "label": "500 мл",
+        "amount": 500,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Кефир 1%",
+    "unit": "ml",
+    "kcal": 40,
+    "protein": 2.8,
+    "fat": 1,
+    "carbs": 4,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "900 мл",
+        "amount": 900,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "1 л",
+        "amount": 1000,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Кефир 2,5%",
+    "unit": "ml",
+    "kcal": 53,
+    "protein": 2.8,
+    "fat": 2.5,
+    "carbs": 3.9,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "900 мл",
+        "amount": 900,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "1 л",
+        "amount": 1000,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Курут",
+    "unit": "g",
+    "kcal": 315,
+    "protein": 40,
+    "fat": 15,
+    "carbs": 5,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "маркировка производителя (оценка)",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Масло сливочное 72,5%",
+    "unit": "g",
+    "kcal": 661,
+    "protein": 0.8,
+    "fat": 72.5,
+    "carbs": 1.3,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "180 г",
+        "amount": 180,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "400 г",
+        "amount": 400,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Масло сливочное 82,5%",
+    "unit": "g",
+    "kcal": 717,
+    "protein": 0.9,
+    "fat": 81.1,
+    "carbs": 0.1,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 173430",
+    "packages": [
+      {
+        "label": "180 г",
+        "amount": 180,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Молоко 2,5%",
+    "unit": "ml",
+    "kcal": 52,
+    "protein": 2.8,
+    "fat": 2.5,
+    "carbs": 4.7,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "900 мл",
+        "amount": 900,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "1 л",
+        "amount": 1000,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Молоко 3,2%",
+    "unit": "ml",
+    "kcal": 59,
+    "protein": 2.9,
+    "fat": 3.2,
+    "carbs": 4.7,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "900 мл",
+        "amount": 900,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "1 л",
+        "amount": 1000,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Молоко сгущённое",
+    "unit": "g",
+    "kcal": 321,
+    "protein": 7.9,
+    "fat": 8.7,
+    "carbs": 54.4,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [
+      "sugar"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171275",
+    "packages": [
+      {
+        "label": "380 г",
+        "amount": 380,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Моцарелла",
+    "unit": "g",
+    "kcal": 299,
+    "protein": 22.2,
+    "fat": 22.1,
+    "carbs": 2.4,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 170845",
+    "packages": [
+      {
+        "label": "125 г",
+        "amount": 125,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "250 г",
+        "amount": 250,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Пармезан",
+    "unit": "g",
+    "kcal": 392,
+    "protein": 35.8,
+    "fat": 25,
+    "carbs": 3.2,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 170848",
+    "packages": [
+      {
+        "label": "180 г",
+        "amount": 180,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Ряженка 4%",
+    "unit": "ml",
+    "kcal": 67,
+    "protein": 2.8,
+    "fat": 4,
+    "carbs": 4.2,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "500 мл",
+        "amount": 500,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Сливки 10%",
+    "unit": "ml",
+    "kcal": 118,
+    "protein": 3,
+    "fat": 10,
+    "carbs": 4,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "200 мл",
+        "amount": 200,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "500 мл",
+        "amount": 500,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Сливки 33%",
+    "unit": "ml",
+    "kcal": 322,
+    "protein": 2.2,
+    "fat": 33,
+    "carbs": 3,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "500 мл",
+        "amount": 500,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Сметана 15%",
+    "unit": "g",
+    "kcal": 158,
+    "protein": 2.6,
+    "fat": 15,
+    "carbs": 3,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "170 г",
+        "amount": 170,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "300 г",
+        "amount": 300,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Сметана 20%",
+    "unit": "g",
+    "kcal": 206,
+    "protein": 2.8,
+    "fat": 20,
+    "carbs": 3.2,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "180 г",
+        "amount": 180,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "300 г",
+        "amount": 300,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Сыр плавленый",
+    "unit": "g",
+    "kcal": 366,
+    "protein": 18.1,
+    "fat": 30.7,
+    "carbs": 4.8,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 170853",
+    "packages": [
+      {
+        "label": "140 г",
+        "amount": 140,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Сыр творожный",
+    "unit": "g",
+    "kcal": 350,
+    "protein": 6.2,
+    "fat": 34.4,
+    "carbs": 5.5,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 173418",
+    "packages": [
+      {
+        "label": "200 г",
+        "amount": 200,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Сыр твёрдый",
+    "unit": "g",
+    "kcal": 356,
+    "protein": 24.9,
+    "fat": 27.4,
+    "carbs": 2.2,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171241",
+    "packages": [
+      {
+        "label": "200 г",
+        "amount": 200,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Творог 5%",
+    "unit": "g",
+    "kcal": 121,
+    "protein": 17.2,
+    "fat": 5,
+    "carbs": 1.8,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "300 г",
+        "amount": 300,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "450 г",
+        "amount": 450,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Творог 9%",
+    "unit": "g",
+    "kcal": 159,
+    "protein": 16.7,
+    "fat": 9,
+    "carbs": 2,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "300 г",
+        "amount": 300,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "450 г",
+        "amount": 450,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Творог обезжиренный",
+    "unit": "g",
+    "kcal": 86,
+    "protein": 18,
+    "fat": 0.6,
+    "carbs": 1.8,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "dairy",
+    "allergens": [
+      "lactose"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "200 г",
+        "amount": 200,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Яйца куриные",
+    "unit": "pcs",
+    "kcal": 157,
+    "protein": 12.7,
+    "fat": 11.5,
+    "carbs": 0.7,
+    "fiber": 0,
+    "gramsPerPiece": 55,
+    "edibleShare": 0.88,
+    "origin": "egg",
+    "allergens": [
+      "eggs"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин",
+    "packages": [
+      {
+        "label": "1 шт",
+        "amount": 1,
+        "isLoose": true,
+        "step": 1
+      },
+      {
+        "label": "10 шт",
+        "amount": 10,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "30 шт",
+        "amount": 30,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Яйца перепелиные",
+    "unit": "pcs",
+    "kcal": 158,
+    "protein": 13.1,
+    "fat": 11.1,
+    "carbs": 0.4,
+    "fiber": 0,
+    "gramsPerPiece": 11,
+    "edibleShare": 0.88,
+    "origin": "egg",
+    "allergens": [
+      "eggs"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 172191",
+    "packages": [
+      {
+        "label": "10 шт",
+        "amount": 10,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "20 шт",
+        "amount": 20,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  }
+]

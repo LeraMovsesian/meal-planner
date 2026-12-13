@@ -1,0 +1,660 @@
+[
+  {
+    "name": "Бадьян",
+    "unit": "g",
+    "kcal": 337,
+    "protein": 17.6,
+    "fat": 15.9,
+    "carbs": 35.4,
+    "fiber": 14.6,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 171316",
+    "packages": [
+      {
+        "label": "10 г",
+        "amount": 10,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Барбарис сушёный",
+    "unit": "g",
+    "kcal": 265,
+    "protein": 4,
+    "fat": 1,
+    "carbs": 60,
+    "fiber": 10,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "маркировка производителя (оценка)",
+    "packages": [
+      {
+        "label": "50 г",
+        "amount": 50,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Горчица",
+    "unit": "g",
+    "kcal": 60,
+    "protein": 3.7,
+    "fat": 3.3,
+    "carbs": 1.8,
+    "fiber": 4,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [
+      "spicy"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 172234",
+    "packages": [
+      {
+        "label": "100 г",
+        "amount": 100,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Зира",
+    "unit": "g",
+    "kcal": 375,
+    "protein": 17.8,
+    "fat": 22.3,
+    "carbs": 33.7,
+    "fiber": 10.5,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 170923",
+    "packages": [
+      {
+        "label": "15 г",
+        "amount": 15,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Имбирь молотый",
+    "unit": "g",
+    "kcal": 335,
+    "protein": 9,
+    "fat": 4.2,
+    "carbs": 57.5,
+    "fiber": 14.1,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 170926",
+    "packages": [
+      {
+        "label": "15 г",
+        "amount": 15,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Карри",
+    "unit": "g",
+    "kcal": 194,
+    "protein": 14.3,
+    "fat": 14,
+    "carbs": 2.6,
+    "fiber": 53.2,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [
+      "spicy"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 170924",
+    "packages": [
+      {
+        "label": "25 г",
+        "amount": 25,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Кетчуп",
+    "unit": "g",
+    "kcal": 101,
+    "protein": 1,
+    "fat": 0.1,
+    "carbs": 27.1,
+    "fiber": 0.3,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 168556",
+    "packages": [
+      {
+        "label": "300 г",
+        "amount": 300,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Кориандр молотый",
+    "unit": "g",
+    "kcal": 298,
+    "protein": 12.4,
+    "fat": 17.8,
+    "carbs": 13.1,
+    "fiber": 41.9,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 170922",
+    "packages": [
+      {
+        "label": "20 г",
+        "amount": 20,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Корица молотая",
+    "unit": "g",
+    "kcal": 137,
+    "protein": 4,
+    "fat": 1.2,
+    "carbs": 27.5,
+    "fiber": 53.1,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 171320",
+    "packages": [
+      {
+        "label": "10 г",
+        "amount": 10,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "25 г",
+        "amount": 25,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Кунжут",
+    "unit": "g",
+    "kcal": 573,
+    "protein": 17.7,
+    "fat": 49.7,
+    "carbs": 11.7,
+    "fiber": 11.8,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [
+      "sesame"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 170150",
+    "packages": [
+      {
+        "label": "15 г",
+        "amount": 15,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Куркума",
+    "unit": "g",
+    "kcal": 246,
+    "protein": 9.7,
+    "fat": 3.3,
+    "carbs": 44.4,
+    "fiber": 22.7,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 172231",
+    "packages": [
+      {
+        "label": "15 г",
+        "amount": 15,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Лавровый лист",
+    "unit": "g",
+    "kcal": 313,
+    "protein": 7.6,
+    "fat": 8.4,
+    "carbs": 48.7,
+    "fiber": 26.3,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 170917",
+    "packages": [
+      {
+        "label": "10 г",
+        "amount": 10,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Майонез",
+    "unit": "g",
+    "kcal": 627,
+    "protein": 3.1,
+    "fat": 67,
+    "carbs": 2.6,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "egg",
+    "allergens": [
+      "eggs"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "Скурихин (майонез 67%)",
+    "packages": [
+      {
+        "label": "200 г",
+        "amount": 200,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "400 г",
+        "amount": 400,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Орегано сушёный",
+    "unit": "g",
+    "kcal": 180,
+    "protein": 9,
+    "fat": 4.3,
+    "carbs": 26.4,
+    "fiber": 42.5,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 171328",
+    "packages": [
+      {
+        "label": "8 г",
+        "amount": 8,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Паприка молотая",
+    "unit": "g",
+    "kcal": 282,
+    "protein": 14.1,
+    "fat": 12.9,
+    "carbs": 19.1,
+    "fiber": 34.9,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 171329",
+    "packages": [
+      {
+        "label": "25 г",
+        "amount": 25,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Перец красный молотый",
+    "unit": "g",
+    "kcal": 318,
+    "protein": 12,
+    "fat": 17.3,
+    "carbs": 29.4,
+    "fiber": 27.2,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [
+      "spicy"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 170932",
+    "packages": [
+      {
+        "label": "20 г",
+        "amount": 20,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Перец чёрный молотый",
+    "unit": "g",
+    "kcal": 251,
+    "protein": 10.4,
+    "fat": 3.3,
+    "carbs": 38.7,
+    "fiber": 25.3,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 170931",
+    "packages": [
+      {
+        "label": "20 г",
+        "amount": 20,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Соевый соус",
+    "unit": "ml",
+    "kcal": 53,
+    "protein": 8.1,
+    "fat": 0.6,
+    "carbs": 4.1,
+    "fiber": 0.8,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [
+      "soy",
+      "gluten"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 174277",
+    "packages": [
+      {
+        "label": "250 мл",
+        "amount": 250,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "500 мл",
+        "amount": 500,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Соль",
+    "unit": "g",
+    "kcal": 0,
+    "protein": 0,
+    "fat": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 173468",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Соус острый чили",
+    "unit": "g",
+    "kcal": 93,
+    "protein": 1.9,
+    "fat": 0.9,
+    "carbs": 17,
+    "fiber": 2.2,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [
+      "spicy",
+      "garlic"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171186",
+    "packages": [
+      {
+        "label": "200 г",
+        "amount": 200,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Уксус столовый 6%",
+    "unit": "ml",
+    "kcal": 0,
+    "protein": 0,
+    "fat": 0,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 172237",
+    "packages": [
+      {
+        "label": "300 мл",
+        "amount": 300,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Уксус яблочный",
+    "unit": "ml",
+    "kcal": 4,
+    "protein": 0,
+    "fat": 0,
+    "carbs": 0.9,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": true,
+    "nutritionSource": "USDA FDC 173469",
+    "packages": [
+      {
+        "label": "500 мл",
+        "amount": 500,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Устричный соус",
+    "unit": "g",
+    "kcal": 51,
+    "protein": 1.4,
+    "fat": 0.3,
+    "carbs": 10.6,
+    "fiber": 0.3,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "seafood",
+    "allergens": [
+      "seafood",
+      "gluten"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174529",
+    "packages": [
+      {
+        "label": "230 г",
+        "amount": 230,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  }
+]

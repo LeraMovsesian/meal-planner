@@ -1,0 +1,50 @@
+[
+  {
+    "code": "globus",
+    "name": "Глобус",
+    "priceMultiplier": 1,
+    "sortOrder": 1,
+    "priceSource": "multiplier",
+    "note": ""
+  },
+  {
+    "code": "alma",
+    "name": "Алма",
+    "priceMultiplier": 1,
+    "sortOrder": 2,
+    "priceSource": "multiplier",
+    "note": ""
+  },
+  {
+    "code": "narodny",
+    "name": "Народный",
+    "priceMultiplier": 1,
+    "sortOrder": 3,
+    "priceSource": "multiplier",
+    "note": ""
+  },
+  {
+    "code": "spar",
+    "name": "SPAR",
+    "priceMultiplier": 1,
+    "sortOrder": 4,
+    "priceSource": "multiplier",
+    "note": ""
+  },
+  {
+    "code": "azia",
+    "name": "Азия",
+    "priceMultiplier": 1,
+    "sortOrder": 5,
+    "priceSource": "multiplier",
+    "note": ""
+  },
+  {
+    "code": "azbuka",
+    "name": "Азбука",
+    "priceMultiplier": 1,
+    "sortOrder": 6,
+    "priceSource": "multiplier",
+    "note": ""
+  }
+]

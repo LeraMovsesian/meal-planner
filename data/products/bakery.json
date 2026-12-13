@@ -1,0 +1,263 @@
+[
+  {
+    "name": "Батон нарезной",
+    "unit": "g",
+    "kcal": 266,
+    "protein": 8.9,
+    "fat": 3.3,
+    "carbs": 46.7,
+    "fiber": 2.7,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [
+      "gluten"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174924",
+    "packages": [
+      {
+        "label": "300 г",
+        "amount": 300,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Лаваш",
+    "unit": "g",
+    "kcal": 275,
+    "protein": 9.1,
+    "fat": 1.2,
+    "carbs": 53.5,
+    "fiber": 2.2,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [
+      "gluten"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174915",
+    "packages": [
+      {
+        "label": "220 г",
+        "amount": 220,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Лепёшка",
+    "unit": "pcs",
+    "kcal": 273,
+    "protein": 8.5,
+    "fat": 3,
+    "carbs": 53,
+    "fiber": 2.2,
+    "gramsPerPiece": 250,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [
+      "gluten"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "маркировка производителя (лепёшка тандырная)",
+    "packages": [
+      {
+        "label": "1 шт",
+        "amount": 1,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Сухари панировочные",
+    "unit": "g",
+    "kcal": 395,
+    "protein": 13.4,
+    "fat": 5.3,
+    "carbs": 67.5,
+    "fiber": 4.5,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [
+      "gluten"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174928",
+    "packages": [
+      {
+        "label": "200 г",
+        "amount": 200,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Хлеб бородинский",
+    "unit": "g",
+    "kcal": 250,
+    "protein": 8.7,
+    "fat": 3.1,
+    "carbs": 41,
+    "fiber": 6.5,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [
+      "gluten"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174918",
+    "packages": [
+      {
+        "label": "400 г",
+        "amount": 400,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Хлеб пшеничный",
+    "unit": "g",
+    "kcal": 266,
+    "protein": 8.9,
+    "fat": 3.3,
+    "carbs": 46.7,
+    "fiber": 2.7,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [
+      "gluten"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174924",
+    "packages": [
+      {
+        "label": "500 г",
+        "amount": 500,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Хлеб тостовый",
+    "unit": "g",
+    "kcal": 266,
+    "protein": 8.9,
+    "fat": 3.3,
+    "carbs": 46.7,
+    "fiber": 2.7,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [
+      "gluten"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174924",
+    "packages": [
+      {
+        "label": "360 г",
+        "amount": 360,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Хлеб цельнозерновой",
+    "unit": "g",
+    "kcal": 252,
+    "protein": 12.5,
+    "fat": 3.5,
+    "carbs": 36.7,
+    "fiber": 6,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [
+      "gluten"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 172688",
+    "packages": [
+      {
+        "label": "350 г",
+        "amount": 350,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Хлебцы ржаные",
+    "unit": "g",
+    "kcal": 276,
+    "protein": 9.6,
+    "fat": 0.9,
+    "carbs": 57.5,
+    "fiber": 22.9,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [
+      "gluten"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 172744",
+    "packages": [
+      {
+        "label": "100 г",
+        "amount": 100,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  }
+]

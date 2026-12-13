@@ -1,0 +1,780 @@
+[
+  {
+    "name": "Баранина (мякоть)",
+    "unit": "g",
+    "kcal": 201,
+    "protein": 18.8,
+    "fat": 13.4,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "red_meat"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 172560",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Баранина на кости",
+    "unit": "g",
+    "kcal": 244,
+    "protein": 17.1,
+    "fat": 19,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.75,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "red_meat"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 172553",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Бараньи рёбрышки",
+    "unit": "g",
+    "kcal": 342,
+    "protein": 15.3,
+    "fat": 30.7,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.7,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "red_meat"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174377",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Бекон",
+    "unit": "g",
+    "kcal": 393,
+    "protein": 13.7,
+    "fat": 37.1,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "pork",
+      "red_meat"
+    ],
+    "containsPork": true,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 168277",
+    "packages": [
+      {
+        "label": "200 г",
+        "amount": 200,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Говядина (мякоть)",
+    "unit": "g",
+    "kcal": 193,
+    "protein": 19.1,
+    "fat": 12.4,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "red_meat"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 169487",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Говядина на кости",
+    "unit": "g",
+    "kcal": 253,
+    "protein": 18.4,
+    "fat": 19.1,
+    "carbs": 0.6,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.75,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "red_meat"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 168664",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Индейка (голень)",
+    "unit": "g",
+    "kcal": 141,
+    "protein": 20,
+    "fat": 6.8,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.7,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171134",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Индейка (филе)",
+    "unit": "g",
+    "kcal": 114,
+    "protein": 23.7,
+    "fat": 1.5,
+    "carbs": 0.1,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171098",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Казы",
+    "unit": "g",
+    "kcal": 330,
+    "protein": 15,
+    "fat": 30,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "red_meat"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "маркировка производителя",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Конина",
+    "unit": "g",
+    "kcal": 133,
+    "protein": 21.4,
+    "fat": 4.6,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "red_meat"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 175086",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Курдючный жир",
+    "unit": "g",
+    "kcal": 665,
+    "protein": 6.7,
+    "fat": 70.6,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "red_meat"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174309",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Куриная грудка",
+    "unit": "g",
+    "kcal": 120,
+    "protein": 22.5,
+    "fat": 2.6,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171077",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Куриная печень",
+    "unit": "g",
+    "kcal": 119,
+    "protein": 16.9,
+    "fat": 4.8,
+    "carbs": 0.7,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.95,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": true,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171060",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Куриное бедро",
+    "unit": "g",
+    "kcal": 221,
+    "protein": 16.5,
+    "fat": 16.6,
+    "carbs": 0.3,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.8,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 172385",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Куриное филе бедра",
+    "unit": "g",
+    "kcal": 121,
+    "protein": 19.7,
+    "fat": 4.1,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 173627",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Куриные голени",
+    "unit": "g",
+    "kcal": 161,
+    "protein": 18.1,
+    "fat": 9.2,
+    "carbs": 0.1,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.7,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 172373",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Куриные желудки",
+    "unit": "g",
+    "kcal": 94,
+    "protein": 17.7,
+    "fat": 2.1,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.95,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171456",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Куриные крылья",
+    "unit": "g",
+    "kcal": 191,
+    "protein": 17.5,
+    "fat": 12.9,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.55,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 172390",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Курица (тушка)",
+    "unit": "g",
+    "kcal": 215,
+    "protein": 18.6,
+    "fat": 15.1,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.7,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171447",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Печень говяжья",
+    "unit": "g",
+    "kcal": 135,
+    "protein": 20.4,
+    "fat": 3.6,
+    "carbs": 3.9,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.95,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "red_meat"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": true,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 169451",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Свинина (лопатка)",
+    "unit": "g",
+    "kcal": 236,
+    "protein": 17.2,
+    "fat": 18,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "pork",
+      "red_meat"
+    ],
+    "containsPork": true,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 167843",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Сосиски куриные",
+    "unit": "g",
+    "kcal": 223,
+    "protein": 15.5,
+    "fat": 16.2,
+    "carbs": 2.7,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171624",
+    "packages": [
+      {
+        "label": "400 г",
+        "amount": 400,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "600 г",
+        "amount": 600,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Фарш бараний",
+    "unit": "g",
+    "kcal": 282,
+    "protein": 16.6,
+    "fat": 23.4,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "red_meat"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174370",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Фарш говяжий",
+    "unit": "g",
+    "kcal": 254,
+    "protein": 17.2,
+    "fat": 20,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "red_meat"
+    ],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174036",
+    "packages": [
+      {
+        "label": "450 г",
+        "amount": 450,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Фарш из индейки",
+    "unit": "g",
+    "kcal": 148,
+    "protein": 19.7,
+    "fat": 7.7,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171505",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Фарш куриный",
+    "unit": "g",
+    "kcal": 143,
+    "protein": 17.4,
+    "fat": 8.1,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "poultry",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171116",
+    "packages": [
+      {
+        "label": "750 г",
+        "amount": 750,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Фарш свиной",
+    "unit": "g",
+    "kcal": 263,
+    "protein": 16.9,
+    "fat": 21.2,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "meat",
+    "allergens": [],
+    "dislikeTags": [
+      "pork",
+      "red_meat"
+    ],
+    "containsPork": true,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 167902",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  }
+]

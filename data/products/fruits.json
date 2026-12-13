@@ -1,0 +1,494 @@
+[
+  {
+    "name": "Абрикосы",
+    "unit": "g",
+    "kcal": 48,
+    "protein": 1.4,
+    "fat": 0.4,
+    "carbs": 9.1,
+    "fiber": 2,
+    "gramsPerPiece": null,
+    "edibleShare": 0.9,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171697",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Авокадо",
+    "unit": "g",
+    "kcal": 160,
+    "protein": 2,
+    "fat": 14.7,
+    "carbs": 1.8,
+    "fiber": 6.7,
+    "gramsPerPiece": null,
+    "edibleShare": 0.7,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171705",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Апельсины",
+    "unit": "g",
+    "kcal": 47,
+    "protein": 0.9,
+    "fat": 0.1,
+    "carbs": 9.4,
+    "fiber": 2.4,
+    "gramsPerPiece": null,
+    "edibleShare": 0.7,
+    "origin": "plant",
+    "allergens": [
+      "citrus"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 169097",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Арбуз",
+    "unit": "g",
+    "kcal": 30,
+    "protein": 0.6,
+    "fat": 0.2,
+    "carbs": 7.2,
+    "fiber": 0.4,
+    "gramsPerPiece": null,
+    "edibleShare": 0.5,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 167765",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Бананы",
+    "unit": "g",
+    "kcal": 89,
+    "protein": 1.1,
+    "fat": 0.3,
+    "carbs": 20.2,
+    "fiber": 2.6,
+    "gramsPerPiece": null,
+    "edibleShare": 0.65,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 173944",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Виноград",
+    "unit": "g",
+    "kcal": 69,
+    "protein": 0.7,
+    "fat": 0.2,
+    "carbs": 17.2,
+    "fiber": 0.9,
+    "gramsPerPiece": null,
+    "edibleShare": 0.95,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174683",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Гранат",
+    "unit": "g",
+    "kcal": 83,
+    "protein": 1.7,
+    "fat": 1.2,
+    "carbs": 14.7,
+    "fiber": 4,
+    "gramsPerPiece": null,
+    "edibleShare": 0.55,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 169134",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Груши",
+    "unit": "g",
+    "kcal": 63,
+    "protein": 0.4,
+    "fat": 0.2,
+    "carbs": 11.9,
+    "fiber": 3.1,
+    "gramsPerPiece": null,
+    "edibleShare": 0.9,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 167776",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Дыня",
+    "unit": "g",
+    "kcal": 36,
+    "protein": 0.5,
+    "fat": 0.1,
+    "carbs": 8.3,
+    "fiber": 0.8,
+    "gramsPerPiece": null,
+    "edibleShare": 0.6,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 169911",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Киви",
+    "unit": "g",
+    "kcal": 61,
+    "protein": 1.1,
+    "fat": 0.5,
+    "carbs": 11.7,
+    "fiber": 3,
+    "gramsPerPiece": null,
+    "edibleShare": 0.85,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 168153",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Клубника",
+    "unit": "g",
+    "kcal": 32,
+    "protein": 0.7,
+    "fat": 0.3,
+    "carbs": 5.7,
+    "fiber": 2,
+    "gramsPerPiece": null,
+    "edibleShare": 0.95,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 167762",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Лимоны",
+    "unit": "g",
+    "kcal": 29,
+    "protein": 1.1,
+    "fat": 0.3,
+    "carbs": 6.5,
+    "fiber": 2.8,
+    "gramsPerPiece": null,
+    "edibleShare": 0.6,
+    "origin": "plant",
+    "allergens": [
+      "citrus"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 167746",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Мандарины",
+    "unit": "g",
+    "kcal": 53,
+    "protein": 0.8,
+    "fat": 0.3,
+    "carbs": 11.5,
+    "fiber": 1.8,
+    "gramsPerPiece": null,
+    "edibleShare": 0.74,
+    "origin": "plant",
+    "allergens": [
+      "citrus"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 169105",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Персики",
+    "unit": "g",
+    "kcal": 39,
+    "protein": 0.9,
+    "fat": 0.3,
+    "carbs": 8,
+    "fiber": 1.5,
+    "gramsPerPiece": null,
+    "edibleShare": 0.9,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 169928",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Сливы",
+    "unit": "g",
+    "kcal": 46,
+    "protein": 0.7,
+    "fat": 0.3,
+    "carbs": 10,
+    "fiber": 1.4,
+    "gramsPerPiece": null,
+    "edibleShare": 0.93,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 169949",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Хурма",
+    "unit": "g",
+    "kcal": 70,
+    "protein": 0.6,
+    "fat": 0.2,
+    "carbs": 15,
+    "fiber": 3.6,
+    "gramsPerPiece": null,
+    "edibleShare": 0.85,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 169941",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Черешня",
+    "unit": "g",
+    "kcal": 63,
+    "protein": 1.1,
+    "fat": 0.2,
+    "carbs": 13.9,
+    "fiber": 2.1,
+    "gramsPerPiece": null,
+    "edibleShare": 0.9,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171719",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Яблоки",
+    "unit": "g",
+    "kcal": 52,
+    "protein": 0.3,
+    "fat": 0.2,
+    "carbs": 11.4,
+    "fiber": 2.4,
+    "gramsPerPiece": null,
+    "edibleShare": 0.88,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 171688",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  }
+]

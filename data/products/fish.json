@@ -1,0 +1,334 @@
+[
+  {
+    "name": "Кальмар (тушка)",
+    "unit": "g",
+    "kcal": 92,
+    "protein": 15.6,
+    "fat": 1.4,
+    "carbs": 3.1,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.95,
+    "origin": "seafood",
+    "allergens": [
+      "seafood"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 174223",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Крабовые палочки",
+    "unit": "g",
+    "kcal": 99,
+    "protein": 15.2,
+    "fat": 0.9,
+    "carbs": 6.9,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "fish",
+    "allergens": [
+      "fish",
+      "eggs"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 173702",
+    "packages": [
+      {
+        "label": "200 г",
+        "amount": 200,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Креветки очищенные",
+    "unit": "g",
+    "kcal": 85,
+    "protein": 20.1,
+    "fat": 0.5,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "seafood",
+    "allergens": [
+      "seafood"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 175179",
+    "packages": [
+      {
+        "label": "300 г",
+        "amount": 300,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Минтай (тушка)",
+    "unit": "g",
+    "kcal": 76,
+    "protein": 17.2,
+    "fat": 0.8,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.7,
+    "origin": "fish",
+    "allergens": [
+      "fish"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 173725",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Пангасиус (филе)",
+    "unit": "g",
+    "kcal": 119,
+    "protein": 15.2,
+    "fat": 5.9,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "fish",
+    "allergens": [
+      "fish"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 175165",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Сельдь слабосолёная (филе)",
+    "unit": "g",
+    "kcal": 158,
+    "protein": 18,
+    "fat": 9,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "fish",
+    "allergens": [
+      "fish"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": true,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 175116",
+    "packages": [
+      {
+        "label": "230 г",
+        "amount": 230,
+        "isLoose": false,
+        "step": null
+      },
+      {
+        "label": "400 г",
+        "amount": 400,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Скумбрия",
+    "unit": "g",
+    "kcal": 205,
+    "protein": 18.6,
+    "fat": 13.9,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.65,
+    "origin": "fish",
+    "allergens": [
+      "fish"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 175119",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Сёмга (филе)",
+    "unit": "g",
+    "kcal": 208,
+    "protein": 20.4,
+    "fat": 13.4,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "fish",
+    "allergens": [
+      "fish"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 175167",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Тунец консервированный",
+    "unit": "g",
+    "kcal": 86,
+    "protein": 19.4,
+    "fat": 1,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "fish",
+    "allergens": [
+      "fish"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 173709",
+    "packages": [
+      {
+        "label": "185 г",
+        "amount": 185,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  },
+  {
+    "name": "Форель (тушка)",
+    "unit": "g",
+    "kcal": 141,
+    "protein": 19.9,
+    "fat": 6.2,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.65,
+    "origin": "fish",
+    "allergens": [
+      "fish"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 173717",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  },
+  {
+    "name": "Хек (тушка)",
+    "unit": "g",
+    "kcal": 90,
+    "protein": 18.3,
+    "fat": 1.3,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 0.75,
+    "origin": "fish",
+    "allergens": [
+      "fish"
+    ],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 173713",
+    "packages": [
+      {
+        "label": "1 кг",
+        "amount": 1000,
+        "isLoose": true,
+        "step": 100
+      }
+    ]
+  }
+]
