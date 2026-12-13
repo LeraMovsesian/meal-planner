@@ -1,0 +1,6 @@
+product,package,store,price_som,date,source
+Масло подсолнечное,1 л,,180,2026-12-01,estimate
+"Молоко 2,5%",1 л,,95,2026-12-01,estimate
+"Молоко 2,5%",1 л,globus,98,2026-12-01,globus-online
+"Молоко 2,5%",1 л,globus,98,2026-12-01,globus-online
+Яйца куриные,10 шт,azia,130,2026-12-02,glovo

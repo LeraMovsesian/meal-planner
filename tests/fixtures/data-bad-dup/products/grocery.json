@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Масло подсолнечное",
+    "unit": "ml",
+    "kcal": 899,
+    "protein": 0,
+    "fat": 99.9,
+    "carbs": 0,
+    "fiber": 0,
+    "gramsPerPiece": null,
+    "edibleShare": 1,
+    "origin": "plant",
+    "allergens": [],
+    "dislikeTags": [],
+    "containsPork": false,
+    "containsAlcohol": false,
+    "pregnancyUnsafe": false,
+    "isStaple": false,
+    "nutritionSource": "USDA FDC 172336",
+    "packages": [
+      {
+        "label": "1 л",
+        "amount": 1000,
+        "isLoose": false,
+        "step": null
+      }
+    ]
+  }
+]

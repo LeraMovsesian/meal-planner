@@ -6,6 +6,7 @@ export const MEAL_TYPES = ["breakfast", "lunch", "dinner", "snack"] as const;
 export const DEPARTMENTS = ["meat", "fish", "dairy", "vegetables", "fruits", "grocery", "bakery", "frozen", "spices", "other"] as const;
 export const ORIGINS = ["meat", "poultry", "fish", "seafood", "dairy", "egg", "honey", "plant"] as const;
 export const UNITS = ["g", "ml", "pcs"] as const;
+export const CUISINES = ["kyrgyz", "uzbek", "uyghur", "dungan", "russian", "european", "asian"] as const;
 
 export type Allergen = (typeof ALLERGENS)[number];
 export type Dislike = (typeof DISLIKES)[number];
@@ -15,6 +16,7 @@ export type MealType = (typeof MEAL_TYPES)[number];
 export type Department = (typeof DEPARTMENTS)[number];
 export type Origin = (typeof ORIGINS)[number];
 export type Unit = (typeof UNITS)[number];
+export type Cuisine = (typeof CUISINES)[number];
 
 export const LABELS: Record<string, string> = {
   // allergens
@@ -36,6 +38,9 @@ export const LABELS: Record<string, string> = {
   grocery: "бакалея", bakery: "хлеб", frozen: "заморозка", spices: "специи и соусы", other: "прочее",
   // origins (meat/fish/seafood/honey shared above)
   poultry: "птица", egg: "яйцо", plant: "растительное",
+  // cuisines
+  kyrgyz: "кыргызская", uzbek: "узбекская", uyghur: "уйгурская", dungan: "дунганская",
+  russian: "русская", european: "европейская", asian: "азиатская",
   // units
   g: "г", ml: "мл", pcs: "шт",
 };

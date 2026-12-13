@@ -1,0 +1,18 @@
+[
+  {
+    "code": "globus",
+    "name": "Глобус",
+    "priceMultiplier": 1,
+    "sortOrder": 1,
+    "priceSource": "site",
+    "note": ""
+  },
+  {
+    "code": "azia",
+    "name": "Азия",
+    "priceMultiplier": 0.95,
+    "sortOrder": 5,
+    "priceSource": "multiplier",
+    "note": "цены оценочные"
+  }
+]

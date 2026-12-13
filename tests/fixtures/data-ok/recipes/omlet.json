@@ -1,0 +1,44 @@
+{
+  "slug": "omlet",
+  "name": "Омлет",
+  "cuisine": "russian",
+  "mealTypes": [
+    "breakfast"
+  ],
+  "servings": 2,
+  "cookedYieldGrams": 280,
+  "activeMinutes": 10,
+  "totalMinutes": 15,
+  "equipmentAll": [
+    "stove"
+  ],
+  "equipmentAny": [],
+  "kidFriendly": true,
+  "kidMinAge": 2,
+  "fridgeDays": 1,
+  "freezable": false,
+  "reheat": "",
+  "sourceUrl": "",
+  "enabled": true,
+  "ingredients": [
+    {
+      "product": "Яйца куриные",
+      "grams": 165
+    },
+    {
+      "product": "Молоко 2,5%",
+      "grams": 80
+    },
+    {
+      "product": "Масло подсолнечное",
+      "grams": 10,
+      "optional": true,
+      "note": "для сковороды"
+    }
+  ],
+  "steps": [
+    "Взбейте яйца с молоком и щепоткой соли.",
+    "Разогрейте масло на сковороде и влейте смесь.",
+    "Готовьте под крышкой на малом огне до плотности."
+  ]
+}
