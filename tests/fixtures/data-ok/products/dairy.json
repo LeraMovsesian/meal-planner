@@ -50,16 +50,16 @@
     "nutritionSource": "Скурихин",
     "packages": [
       {
-        "label": "10 шт",
-        "amount": 10,
-        "isLoose": false,
-        "step": null
-      },
-      {
         "label": "1 шт",
         "amount": 1,
         "isLoose": true,
         "step": 1
+      },
+      {
+        "label": "10 шт",
+        "amount": 10,
+        "isLoose": false,
+        "step": null
       }
     ]
   }

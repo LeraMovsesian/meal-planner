@@ -51,8 +51,8 @@ export const ProductSchema = z.strictObject({
 export const IngredientSchema = z.strictObject({
   product: z.string().min(1),
   grams: z.number().positive(),
-  optional: z.boolean().optional(),
-  note: z.string().optional(),
+  optional: z.literal(true).optional(),
+  note: z.string().min(1).optional(),
 });
 
 export const RecipeSchema = z.strictObject({

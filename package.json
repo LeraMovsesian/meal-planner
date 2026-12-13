@@ -13,7 +13,8 @@
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
     "db:seed": "tsx scripts/seed.ts",
-    "data:import": "tsx scripts/data-import.ts"
+    "data:import": "tsx scripts/data-import.ts",
+    "data:export": "tsx scripts/data-export.ts"
   },
   "dependencies": {
     "drizzle-orm": "^0.45.4",

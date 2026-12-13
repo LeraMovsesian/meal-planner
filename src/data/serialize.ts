@@ -24,7 +24,7 @@ export function serializeCatalog(catalog: Catalog): Map<string, string> {
         allergens: p.allergens, dislikeTags: p.dislikeTags,
         containsPork: p.containsPork, containsAlcohol: p.containsAlcohol, pregnancyUnsafe: p.pregnancyUnsafe,
         isStaple: p.isStaple, nutritionSource: p.nutritionSource,
-        packages: p.packages.map((k) => ({ label: k.label, amount: k.amount, isLoose: k.isLoose, step: k.step })),
+        packages: [...p.packages].sort((a, b) => a.amount - b.amount || cmp(a.label, b.label)).map((k) => ({ label: k.label, amount: k.amount, isLoose: k.isLoose, step: k.step })),
       }));
     if (items.length > 0) out.set(`products/${dep}.json`, json(items));
   }
