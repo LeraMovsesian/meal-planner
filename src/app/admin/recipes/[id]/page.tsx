@@ -32,7 +32,6 @@ export default async function RecipePage({ params }: { params: Promise<{ id: str
       <div style={{ display: "flex", gap: 32, alignItems: "flex-start", flexWrap: "wrap" }}>
         <div style={{ flex: "1 1 640px" }}>
           <RecipeForm
-            key={v.updatedAt.getTime()}
             products={products}
             recipe={{
               ...v,

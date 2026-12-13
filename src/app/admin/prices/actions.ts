@@ -8,7 +8,7 @@ import { recheckRecipes } from "@/db/queries/recipes";
 import { parseNumber } from "@/lib/parse-number";
 import { requireAdmin } from "@/lib/require-admin";
 
-export type PriceFormState = { error?: string; ok?: boolean };
+export type PriceFormState = { error?: string; ok?: boolean; warning?: string };
 
 export async function setPriceAction(_prev: PriceFormState, formData: FormData): Promise<PriceFormState> {
   await requireAdmin();
@@ -27,12 +27,18 @@ export async function setPriceAction(_prev: PriceFormState, formData: FormData):
   }
   try {
     await setPrice(db, { packageId, storeId, priceSom });
-    const productId = await getPackageProductId(db, packageId);
-    if (productId !== null) await recheckRecipes(db, productId);
   } catch (e) {
     console.error(e);
     return { error: "Не удалось сохранить" };
   }
+  let warning: string | undefined;
+  try {
+    const productId = await getPackageProductId(db, packageId);
+    if (productId !== null) await recheckRecipes(db, productId);
+  } catch (e) {
+    console.error(e);
+    warning = "Сохранено, но пересчёт рецептов не удался";
+  }
   revalidatePath("/admin/prices");
-  return { ok: true };
+  return warning ? { ok: true, warning } : { ok: true };
 }

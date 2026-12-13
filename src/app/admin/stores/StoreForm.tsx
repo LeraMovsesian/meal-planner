@@ -1,5 +1,6 @@
 "use client";
 
+import { KeepForm } from "@/app/admin/KeepForm";
 import { useActionState } from "react";
 import { saveStoreAction, type StoreFormState } from "./actions";
 
@@ -11,7 +12,7 @@ export default function StoreForm({ store }: { store?: StoreRow }) {
   const [state, action, pending] = useActionState<StoreFormState, FormData>(saveStoreAction, {});
   const e = state.errors ?? {};
   return (
-    <form action={action} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8, flexWrap: "wrap" }}>
+    <KeepForm action={action} state={state} resetOnOk={!store} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8, flexWrap: "wrap" }}>
       {store && <input type="hidden" name="id" value={store.id} />}
       <label>
         <span style={{ display: "block", fontSize: 12 }}>Код</span>
@@ -42,6 +43,6 @@ export default function StoreForm({ store }: { store?: StoreRow }) {
           {state.message}
         </span>
       )}
-    </form>
+    </KeepForm>
   );
 }

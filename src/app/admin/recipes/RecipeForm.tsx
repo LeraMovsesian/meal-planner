@@ -1,5 +1,6 @@
 "use client";
 
+import { KeepForm } from "@/app/admin/KeepForm";
 import { useActionState, useState } from "react";
 import { EQUIPMENT, LABELS, MEAL_TYPES } from "@/db/enums";
 import { saveRecipeAction, type RecipeFormState } from "./actions";
@@ -48,7 +49,7 @@ export function RecipeForm({ recipe, products }: { recipe?: RecipeFormData; prod
     </label>
   );
   return (
-    <form action={action} style={{ display: "grid", gap: 12 }}>
+    <KeepForm action={action} state={state} style={{ display: "grid", gap: 12 }}>
       {recipe && <input type="hidden" name="id" value={recipe.id} />}
       <label>
         <span style={cap}>Название</span>
@@ -132,6 +133,6 @@ export function RecipeForm({ recipe, products }: { recipe?: RecipeFormData; prod
         <button type="submit" disabled={pending}>Сохранить</button>
         {state.message && <span role="status" style={{ marginLeft: 12, color: state.ok ? "green" : "crimson" }}>{state.message}</span>}
       </div>
-    </form>
+    </KeepForm>
   );
 }

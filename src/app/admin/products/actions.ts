@@ -18,6 +18,19 @@ function collectErrors(error: z.ZodError): Record<string, string> {
   return errors;
 }
 
+const RECHECK_WARNING = "Сохранено, но пересчёт рецептов не удался";
+
+/** Recheck after a successful write; a failure is logged and must not mask the saved data. */
+async function safeRecheck(productId: number): Promise<boolean> {
+  try {
+    await recheckRecipes(db, productId);
+    return true;
+  } catch (e) {
+    console.error(e);
+    return false;
+  }
+}
+
 function pgCode(e: unknown): string | undefined {
   return (e as { code?: string }).code ?? (e as { cause?: { code?: string } }).cause?.code;
 }
@@ -92,16 +105,16 @@ export async function saveProductAction(_prev: FormState, formData: FormData): P
   let id: number;
   try {
     id = await saveProduct(db, parsed.data);
-    await recheckRecipes(db, id);
   } catch (e) {
     if (pgCode(e) === "23505") return { errors: { name: "Продукт с таким названием уже есть" } };
     console.error(e);
     return { message: "Не удалось сохранить" };
   }
+  const recheckFailed = !(await safeRecheck(id));
   revalidatePath("/admin/products");
   if (parsed.data.id === undefined) redirect(`/admin/products/${id}`);
   revalidatePath(`/admin/products/${id}`);
-  return { ok: true, message: "Сохранено" };
+  return { ok: true, message: recheckFailed ? RECHECK_WARNING : "Сохранено" };
 }
 
 export type DeleteState = { message?: string; usedIn?: string[] };
@@ -142,14 +155,14 @@ export async function savePackageAction(_prev: FormState, formData: FormData): P
   }
   try {
     await savePackage(db, parsed.data);
-    await recheckRecipes(db, parsed.data.productId);
   } catch (e) {
     console.error(e);
     return { message: "Не удалось сохранить" };
   }
+  const recheckFailed = !(await safeRecheck(parsed.data.productId));
   revalidatePath(`/admin/products/${parsed.data.productId}`);
   revalidatePath("/admin/prices");
-  return { ok: true, message: parsed.data.id !== undefined ? "Сохранено" : "Упаковка добавлена" };
+  return { ok: true, message: recheckFailed ? RECHECK_WARNING : parsed.data.id !== undefined ? "Сохранено" : "Упаковка добавлена" };
 }
 
 export async function deletePackageAction(formData: FormData): Promise<void> {
@@ -159,7 +172,7 @@ export async function deletePackageAction(formData: FormData): Promise<void> {
   if (id === undefined || Number.isNaN(id)) return;
   const ownerId = await getPackageProductId(db, id);
   await deletePackage(db, id);
-  if (ownerId !== null) await recheckRecipes(db, ownerId);
+  if (ownerId !== null) await safeRecheck(ownerId);
   if (typeof productId === "number" && !Number.isNaN(productId)) revalidatePath(`/admin/products/${productId}`);
   revalidatePath("/admin/prices");
 }

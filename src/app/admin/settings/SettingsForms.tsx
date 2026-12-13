@@ -1,5 +1,6 @@
 "use client";
 
+import { KeepForm } from "@/app/admin/KeepForm";
 import { useActionState } from "react";
 import { saveCoefficientsAction, savePromoAction, type SettingsFormState } from "./actions";
 
@@ -15,7 +16,7 @@ export function PromoForm({ value }: { value: { enabled: boolean; badge: string;
   const [state, action, pending] = useActionState<SettingsFormState, FormData>(savePromoAction, {});
   const e = state.errors ?? {};
   return (
-    <form action={action} style={{ display: "grid", gap: 12, maxWidth: 480 }}>
+    <KeepForm action={action} state={state} style={{ display: "grid", gap: 12, maxWidth: 480 }}>
       <label><input type="checkbox" name="enabled" defaultChecked={value.enabled} /> Показывать баннер</label>
       <label>Бейдж
         <input name="badge" defaultValue={value.badge} style={field} />
@@ -30,7 +31,7 @@ export function PromoForm({ value }: { value: { enabled: boolean; badge: string;
         {e.text && <span role="alert" style={err}>{e.text}</span>}
       </label>
       <div><button type="submit" disabled={pending}>Сохранить</button> <Status state={state} /></div>
-    </form>
+    </KeepForm>
   );
 }
 
@@ -38,7 +39,7 @@ export function CoefficientsForm({ value }: { value: Record<string, number> }) {
   const [state, action, pending] = useActionState<SettingsFormState, FormData>(saveCoefficientsAction, {});
   const e = state.errors ?? {};
   return (
-    <form action={action} style={{ display: "grid", gap: 12, maxWidth: 320 }}>
+    <KeepForm action={action} state={state} style={{ display: "grid", gap: 12, maxWidth: 320 }}>
       {Object.entries(value).map(([age, v]) => (
         <label key={age}>Возраст {age}
           <input name={age} defaultValue={String(v).replace(".", ",")} inputMode="decimal" style={field} />
@@ -46,6 +47,6 @@ export function CoefficientsForm({ value }: { value: Record<string, number> }) {
         </label>
       ))}
       <div><button type="submit" disabled={pending}>Сохранить</button> <Status state={state} /></div>
-    </form>
+    </KeepForm>
   );
 }

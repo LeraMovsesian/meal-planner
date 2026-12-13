@@ -1,5 +1,6 @@
 "use client";
 
+import { KeepForm } from "@/app/admin/KeepForm";
 import { useActionState } from "react";
 import { ALLERGENS, DEPARTMENTS, DEPARTMENT_LABELS, DISLIKES, LABELS, ORIGINS, UNITS } from "@/db/enums";
 import {
@@ -30,7 +31,7 @@ export function ProductForm({ product }: { product?: ProductRow }) {
     </label>
   );
   return (
-    <form action={action} style={{ display: "grid", gap: 12, maxWidth: 720 }}>
+    <KeepForm action={action} state={state} style={{ display: "grid", gap: 12, maxWidth: 720 }}>
       {product && <input type="hidden" name="id" value={product.id} />}
       <label>
         <span style={cap}>Название</span>
@@ -104,7 +105,7 @@ export function ProductForm({ product }: { product?: ProductRow }) {
         <button type="submit" disabled={pending}>{product ? "Сохранить" : "Создать"}</button>{" "}
         {state.message && <span role={state.ok ? "status" : "alert"} style={{ color: state.ok ? "green" : "crimson" }}>{state.message}</span>}
       </div>
-    </form>
+    </KeepForm>
   );
 }
 
@@ -114,7 +115,7 @@ export function PackageForm({ productId, pkg }: { productId: number; pkg?: Packa
   const [state, action, pending] = useActionState<FormState, FormData>(savePackageAction, {});
   const e = state.errors ?? {};
   return (
-    <form action={action} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8, flexWrap: "wrap" }}>
+    <KeepForm action={action} state={state} resetOnOk={!pkg} style={{ display: "flex", gap: 8, alignItems: "flex-start", marginBottom: 8, flexWrap: "wrap" }}>
       {pkg && <input type="hidden" name="id" value={pkg.id} />}
       <input type="hidden" name="productId" value={productId} />
       <label>
@@ -139,7 +140,7 @@ export function PackageForm({ productId, pkg }: { productId: number; pkg?: Packa
       {state.message && (
         <span role={state.ok ? "status" : "alert"} style={{ alignSelf: "center", color: state.ok ? "green" : "crimson" }}>{state.message}</span>
       )}
-    </form>
+    </KeepForm>
   );
 }
 
