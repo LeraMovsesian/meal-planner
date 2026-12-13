@@ -56,3 +56,31 @@ describe("catalog schema", () => {
     await expect(db.delete(products).where(eq(products.id, product.id))).rejects.toThrow();
   });
 });
+
+describe("recipe slug and price source", () => {
+  const base = { name: "Плов", mealTypes: [] as string[], equipmentAll: [] as string[], equipmentAny: [] as string[], checkErrors: [] as string[] };
+  it("rejects two recipes with the same slug but allows several NULL slugs", async () => {
+    await db.insert(recipes).values({ ...base, slug: "plov" });
+    await expect(db.insert(recipes).values({ ...base, slug: "plov" })).rejects.toThrow();
+    await db.insert(recipes).values({ ...base });
+    await db.insert(recipes).values({ ...base });
+  });
+  it("defaults price source to empty string", async () => {
+    const { pkg } = await seedPackage();
+    const [row] = await db.insert(prices).values({ packageId: pkg.id, storeId: null, priceSom: 100 }).returning();
+    expect(row.source).toBe("");
+  });
+});
+
+describe("setPrice source", () => {
+  it("stores source, defaults to '' and updates on conflict", async () => {
+    const { pkg } = await seedPackage();
+    const { setPrice } = await import("@/db/queries/prices");
+    await setPrice(db, { packageId: pkg.id, storeId: null, priceSom: 100 });
+    expect((await db.select().from(prices))[0].source).toBe("");
+    await setPrice(db, { packageId: pkg.id, storeId: null, priceSom: 110, source: "glovo" });
+    const rows = await db.select().from(prices);
+    expect(rows).toHaveLength(1);
+    expect(rows[0]).toMatchObject({ priceSom: 110, source: "glovo" });
+  });
+});

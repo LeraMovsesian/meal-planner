@@ -8,6 +8,13 @@
       "when": 1797181438613,
       "tag": "0000_luxuriant_strong_guy",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797184010113,
+      "tag": "0001_yielding_fallen_one",
+      "breakpoints": true
     }
   ]
 }

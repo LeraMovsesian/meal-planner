@@ -3,12 +3,15 @@ import type { Db } from "@/db/client";
 import type { Diet, Equipment, MealType } from "@/db/enums";
 import { products, recipeIngredients, recipes, recipeSteps } from "@/db/schema";
 import { checkRecipe, deriveTags, nutritionPerServing, type IngredientInput, type Nutrition, type ProductFacts } from "@/domain/recipe";
+import { slugify } from "@/lib/slug";
 import { getProductFacts } from "./products";
 
 type Tx = Pick<Db, "select" | "insert" | "update" | "delete" | "selectDistinct" | "execute">;
 
 export type RecipeFormInput = {
   id?: number;
+  /** Empty/absent: keep the current slug, or derive one from the name. */
+  slug?: string | null;
   name: string;
   cuisine: string;
   mealTypes: MealType[];
@@ -100,16 +103,30 @@ async function recheckIds(tx: Tx, ids: number[]): Promise<void> {
   }
 }
 
+/** slugify(name), with -2, -3, ... appended until unused (ignoring recipe `selfId`). */
+async function uniqueSlug(tx: Tx, name: string, selfId?: number): Promise<string> {
+  const base = slugify(name) || "recipe";
+  for (let n = 1; ; n++) {
+    const candidate = n === 1 ? base : `${base}-${n}`;
+    const [clash] = await tx.select({ id: recipes.id }).from(recipes).where(eq(recipes.slug, candidate)).limit(1);
+    if (!clash || clash.id === selfId) return candidate;
+  }
+}
+
 export async function saveRecipe(db: Db, input: RecipeFormInput): Promise<number> {
-  const { id, ingredients, steps, ...values } = input;
+  const { id, ingredients, steps, slug: slugIn, ...values } = input;
   return db.transaction(async (tx) => {
     let recipeId: number;
+    const explicit = slugIn?.trim() || undefined;
     if (id === undefined) {
-      const [row] = await tx.insert(recipes).values({ ...values, updatedAt: new Date() }).returning({ id: recipes.id });
+      const slug = explicit ?? (await uniqueSlug(tx, values.name));
+      const [row] = await tx.insert(recipes).values({ ...values, slug, updatedAt: new Date() }).returning({ id: recipes.id });
       recipeId = row.id;
     } else {
-      const [row] = await tx.update(recipes).set({ ...values, updatedAt: new Date() }).where(eq(recipes.id, id)).returning({ id: recipes.id });
-      if (!row) throw new Error(`Recipe ${id} not found`);
+      const [cur] = await tx.select({ slug: recipes.slug }).from(recipes).where(eq(recipes.id, id));
+      if (!cur) throw new Error(`Recipe ${id} not found`);
+      const slug = explicit ?? cur.slug ?? (await uniqueSlug(tx, values.name, id));
+      const [row] = await tx.update(recipes).set({ ...values, slug, updatedAt: new Date() }).where(eq(recipes.id, id)).returning({ id: recipes.id });
       recipeId = row.id;
       await tx.delete(recipeIngredients).where(eq(recipeIngredients.recipeId, recipeId));
       await tx.delete(recipeSteps).where(eq(recipeSteps.recipeId, recipeId));

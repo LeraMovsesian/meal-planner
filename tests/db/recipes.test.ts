@@ -88,3 +88,22 @@ describe("recipes", () => {
     expect((await listRecipes(db, { mealType: "dinner" }))).toHaveLength(0);
   });
 });
+
+describe("recipe slug on save", () => {
+  it("assigns slugify(name) and then -2, -3 on conflicts; keeps slug on edit", async () => {
+    const p = await priced("Рис");
+    const a = await saveRecipe(db, recipe([{ productId: p, gramsPerServing: 80 }]));
+    const b = await saveRecipe(db, recipe([{ productId: p, gramsPerServing: 80 }]));
+    const c = await saveRecipe(db, recipe([{ productId: p, gramsPerServing: 80 }], { slug: "" }));
+    expect((await getRecipeView(db, a))!.slug).toBe("plov");
+    expect((await getRecipeView(db, b))!.slug).toBe("plov-2");
+    expect((await getRecipeView(db, c))!.slug).toBe("plov-3");
+    await saveRecipe(db, recipe([{ productId: p, gramsPerServing: 90 }], { id: b, name: "Другое имя" }));
+    expect((await getRecipeView(db, b))!.slug).toBe("plov-2");
+  });
+  it("uses an explicit slug as is", async () => {
+    const p = await priced("Рис");
+    const id = await saveRecipe(db, recipe([{ productId: p, gramsPerServing: 80 }], { slug: "my-plov" }));
+    expect((await getRecipeView(db, id))!.slug).toBe("my-plov");
+  });
+});

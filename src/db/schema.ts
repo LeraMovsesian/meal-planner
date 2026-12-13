@@ -59,6 +59,7 @@ export const prices = pgTable(
     packageId: integer("package_id").notNull().references(() => packages.id, { onDelete: "cascade" }),
     storeId: integer("store_id").references(() => stores.id),
     priceSom: integer("price_som").notNull(),
+    source: text("source").notNull().default(""),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
   },
   (t) => [unique("prices_package_store_unique").on(t.packageId, t.storeId).nullsNotDistinct()],
@@ -66,6 +67,7 @@ export const prices = pgTable(
 
 export const recipes = pgTable("recipes", {
   id: serial("id").primaryKey(),
+  slug: text("slug").unique(),
   name: text("name").notNull(),
   cuisine: text("cuisine").notNull().default(""),
   mealTypes: textArray("meal_types"),

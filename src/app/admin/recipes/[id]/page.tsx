@@ -29,6 +29,7 @@ export default async function RecipePage({ params }: { params: Promise<{ id: str
     <main style={{ padding: 24 }}>
       <p><Link href="/admin/recipes">← Рецепты</Link></p>
       <h1>{v.name}</h1>
+      <p>Slug: <code>{v.slug ?? "—"}</code></p>
       <div style={{ display: "flex", gap: 32, alignItems: "flex-start", flexWrap: "wrap" }}>
         <div style={{ flex: "1 1 640px" }}>
           <RecipeForm

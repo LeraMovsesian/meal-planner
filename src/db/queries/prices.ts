@@ -51,9 +51,9 @@ export async function priceGrid(db: Db, now: Date = new Date()): Promise<PriceGr
 
 export async function setPrice(
   db: Db,
-  input: { packageId: number; storeId: number | null; priceSom: number | null },
+  input: { packageId: number; storeId: number | null; priceSom: number | null; source?: string },
 ): Promise<void> {
-  const { packageId, storeId, priceSom } = input;
+  const { packageId, storeId, priceSom, source = "" } = input;
   if (priceSom !== null && (!Number.isInteger(priceSom) || priceSom <= 0)) {
     throw new Error("priceSom must be a positive integer or null");
   }
@@ -64,6 +64,6 @@ export async function setPrice(
   }
   await db
     .insert(prices)
-    .values({ packageId, storeId, priceSom, updatedAt: new Date() })
-    .onConflictDoUpdate({ target: [prices.packageId, prices.storeId], set: { priceSom, updatedAt: new Date() } });
+    .values({ packageId, storeId, priceSom, source, updatedAt: new Date() })
+    .onConflictDoUpdate({ target: [prices.packageId, prices.storeId], set: { priceSom, source, updatedAt: new Date() } });
 }
