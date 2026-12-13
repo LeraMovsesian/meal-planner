@@ -18,6 +18,8 @@ export const stores = pgTable("stores", {
   priceMultiplier: num("price_multiplier", 4, 2).notNull().default(1.0),
   sortOrder: integer("sort_order").notNull().default(0),
   active: boolean("active").notNull().default(true),
+  priceSource: text("price_source").notNull().default("multiplier"),
+  note: text("note").notNull().default(""),
 });
 
 export const products = pgTable("products", {

@@ -15,6 +15,13 @@
       "when": 1797184010113,
       "tag": "0001_yielding_fallen_one",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797184287276,
+      "tag": "0002_solid_avengers",
+      "breakpoints": true
     }
   ]
 }

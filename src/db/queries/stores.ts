@@ -10,6 +10,8 @@ export type StoreInput = {
   priceMultiplier: number;
   sortOrder: number;
   active: boolean;
+  priceSource?: string;
+  note?: string;
 };
 
 export async function listStores(db: Db): Promise<Store[]> {
@@ -23,7 +25,7 @@ export async function upsertStore(db: Db, input: StoreInput): Promise<Store> {
     return row;
   }
   // `code` is immutable after creation: prices and other data refer to it.
-  const updatable = { name: values.name, priceMultiplier: values.priceMultiplier, sortOrder: values.sortOrder, active: values.active };
+  const updatable = { name: values.name, priceMultiplier: values.priceMultiplier, sortOrder: values.sortOrder, active: values.active, priceSource: values.priceSource, note: values.note };
   const [row] = await db.update(stores).set(updatable).where(eq(stores.id, id)).returning();
   if (!row) throw new Error(`Store ${id} not found`);
   return row;
