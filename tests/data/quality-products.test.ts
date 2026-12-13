@@ -5,6 +5,16 @@ import { DEPARTMENTS } from "@/db/enums";
 
 const dataDir = path.join(__dirname, "..", "..", "data");
 
+// Source energy that P/F/C/fiber cannot explain; values are kept as in the source (USDA FDC).
+const KCAL_EXCEPTIONS = new Set([
+  "Уксус столовый 6%", // energy comes from acetic acid, not P/F/C
+  "Уксус яблочный", // energy comes from acetic acid, not P/F/C
+  "Разрыхлитель", // USDA kcal below its starch content; all baking-powder records disagree
+  "Какао-порошок", // USDA food-specific Atwater factors for cocoa
+  "Кориандр молотый", // USDA food-specific Atwater factors for spices
+  "Перец красный молотый", // USDA food-specific Atwater factors for spices
+]);
+
 describe("data quality: products", async () => {
   const catalog = await loadDataDir(dataDir);
   const products = catalog.products;
@@ -13,11 +23,12 @@ describe("data quality: products", async () => {
     expect(products.length).toBeGreaterThanOrEqual(190);
   });
 
-  it("kcal matches 4·P + 9·F + 4·C within max(15, 15%), except staples with 0 kcal", () => {
+  it("kcal matches 4·P + 9·F + 4·C + 2·fiber within max(15, 15%), except staples with 0 kcal and listed exceptions", () => {
     const bad = products
       .filter((p) => !(p.isStaple && p.kcal === 0))
-      .filter((p) => Math.abs(4 * p.protein + 9 * p.fat + 4 * p.carbs - p.kcal) > Math.max(15, 0.15 * p.kcal))
-      .map((p) => `${p.name}: ${p.kcal} vs ${Math.round(4 * p.protein + 9 * p.fat + 4 * p.carbs)}`);
+      .filter((p) => !KCAL_EXCEPTIONS.has(p.name))
+      .filter((p) => Math.abs(4 * p.protein + 9 * p.fat + 4 * p.carbs + 2 * p.fiber - p.kcal) > Math.max(15, 0.15 * p.kcal))
+      .map((p) => `${p.name}: ${p.kcal} vs ${Math.round(4 * p.protein + 9 * p.fat + 4 * p.carbs + 2 * p.fiber)}`);
     expect(bad).toEqual([]);
   });
 

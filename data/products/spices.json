@@ -139,7 +139,7 @@
   {
     "name": "Карри",
     "unit": "g",
-    "kcal": 194,
+    "kcal": 325,
     "protein": 14.3,
     "fat": 14,
     "carbs": 2.6,
@@ -222,7 +222,7 @@
   {
     "name": "Корица молотая",
     "unit": "g",
-    "kcal": 137,
+    "kcal": 247,
     "protein": 4,
     "fat": 1.2,
     "carbs": 27.5,
@@ -284,7 +284,7 @@
   {
     "name": "Куркума",
     "unit": "g",
-    "kcal": 246,
+    "kcal": 312,
     "protein": 9.7,
     "fat": 3.3,
     "carbs": 44.4,
@@ -373,7 +373,7 @@
   {
     "name": "Орегано сушёный",
     "unit": "g",
-    "kcal": 180,
+    "kcal": 265,
     "protein": 9,
     "fat": 4.3,
     "carbs": 26.4,
@@ -576,7 +576,7 @@
   {
     "name": "Уксус столовый 6%",
     "unit": "ml",
-    "kcal": 0,
+    "kcal": 18,
     "protein": 0,
     "fat": 0,
     "carbs": 0,
@@ -603,7 +603,7 @@
   {
     "name": "Уксус яблочный",
     "unit": "ml",
-    "kcal": 4,
+    "kcal": 21,
     "protein": 0,
     "fat": 0,
     "carbs": 0.9,
