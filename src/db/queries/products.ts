@@ -118,3 +118,8 @@ export async function getProductFacts(db: Db, ids: number[]): Promise<ProductFac
     hasAnyPrice: pricedSet.has(p.id),
   }));
 }
+
+export async function getPackageProductId(db: Db, packageId: number): Promise<number | null> {
+  const [row] = await db.select({ productId: packages.productId }).from(packages).where(eq(packages.id, packageId));
+  return row?.productId ?? null;
+}

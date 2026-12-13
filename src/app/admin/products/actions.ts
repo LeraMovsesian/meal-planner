@@ -5,7 +5,8 @@ import { redirect } from "next/navigation";
 import { z } from "zod";
 import { db } from "@/db/client";
 import { ALLERGENS, DEPARTMENTS, DISLIKES, ORIGINS, UNITS } from "@/db/enums";
-import { deletePackage, deleteProduct, savePackage, saveProduct } from "@/db/queries/products";
+import { deletePackage, deleteProduct, getPackageProductId, savePackage, saveProduct } from "@/db/queries/products";
+import { recheckRecipes } from "@/db/queries/recipes";
 import { parseNumber } from "@/lib/parse-number";
 import { requireAdmin } from "@/lib/require-admin";
 
@@ -91,6 +92,7 @@ export async function saveProductAction(_prev: FormState, formData: FormData): P
   let id: number;
   try {
     id = await saveProduct(db, parsed.data);
+    await recheckRecipes(db, id);
   } catch (e) {
     if (pgCode(e) === "23505") return { errors: { name: "Продукт с таким названием уже есть" } };
     console.error(e);
@@ -140,6 +142,7 @@ export async function savePackageAction(_prev: FormState, formData: FormData): P
   }
   try {
     await savePackage(db, parsed.data);
+    await recheckRecipes(db, parsed.data.productId);
   } catch (e) {
     console.error(e);
     return { message: "Не удалось сохранить" };
@@ -154,7 +157,9 @@ export async function deletePackageAction(formData: FormData): Promise<void> {
   const id = parseId(formData.get("id"));
   const productId = parseId(formData.get("productId"));
   if (id === undefined || Number.isNaN(id)) return;
+  const ownerId = await getPackageProductId(db, id);
   await deletePackage(db, id);
+  if (ownerId !== null) await recheckRecipes(db, ownerId);
   if (typeof productId === "number" && !Number.isNaN(productId)) revalidatePath(`/admin/products/${productId}`);
   revalidatePath("/admin/prices");
 }

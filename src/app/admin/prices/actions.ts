@@ -3,6 +3,8 @@
 import { revalidatePath } from "next/cache";
 import { db } from "@/db/client";
 import { setPrice } from "@/db/queries/prices";
+import { getPackageProductId } from "@/db/queries/products";
+import { recheckRecipes } from "@/db/queries/recipes";
 import { parseNumber } from "@/lib/parse-number";
 import { requireAdmin } from "@/lib/require-admin";
 
@@ -25,6 +27,8 @@ export async function setPriceAction(_prev: PriceFormState, formData: FormData):
   }
   try {
     await setPrice(db, { packageId, storeId, priceSom });
+    const productId = await getPackageProductId(db, packageId);
+    if (productId !== null) await recheckRecipes(db, productId);
   } catch (e) {
     console.error(e);
     return { error: "Не удалось сохранить" };
