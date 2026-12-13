@@ -13,7 +13,7 @@ npm run db:seed           # начальные данные (после Task 2)
 npm run dev               # http://localhost:3000, админка: /admin
 ```
 
-`npm run db:up` идемпотентен; при запуске от root использует системного пользователя `postgres`.
+`npm run db:up` идемпотентен. Каталог данных: `./.pgdata`; при запуске от root (postgres не работает от root) скрипт использует пользователя `postgres` и каталог `/var/lib/meal-planner-pg`. Переопределить: `PGDATA_DIR=/path npm run db:up`. Права на родительские каталоги проекта скрипт не меняет.
 
 ## Тесты
 

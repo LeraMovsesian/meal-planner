@@ -4,7 +4,15 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PGBIN="${PGBIN:-/usr/lib/postgresql/16/bin}"
-PGDATA="$ROOT/.pgdata"
+# Data dir: PGDATA_DIR override; as root default to a postgres-owned dir outside the project,
+# otherwise ./.pgdata
+if [ -n "${PGDATA_DIR:-}" ]; then
+  PGDATA="$PGDATA_DIR"
+elif [ "$(id -u)" = "0" ]; then
+  PGDATA="/var/lib/meal-planner-pg"
+else
+  PGDATA="$ROOT/.pgdata"
+fi
 PGPORT="${PGPORT:-5433}"
 PGUSER_OS="postgres"
 
@@ -21,10 +29,6 @@ if [ "$(id -u)" = "0" ]; then
   id "$PGUSER_OS" >/dev/null 2>&1 || useradd -r "$PGUSER_OS"
   mkdir -p "$PGDATA"
   chown "$PGUSER_OS" "$PGDATA"
-  # postgres user must be able to traverse the path to PGDATA
-  chmod o+x "$ROOT" 2>/dev/null || true
-  d="$(dirname "$ROOT")"
-  while [ "$d" != "/" ]; do chmod o+x "$d" 2>/dev/null || true; d="$(dirname "$d")"; done
 fi
 
 if [ ! -f "$PGDATA/PG_VERSION" ]; then
@@ -36,9 +40,9 @@ if ! run "$PGBIN/pg_ctl" -D "$PGDATA" status >/dev/null 2>&1; then
 fi
 
 for db in meal_planner meal_planner_test; do
-  exists=$(psql -h localhost -p "$PGPORT" -U postgres -d postgres -tAc "SELECT 1 FROM pg_database WHERE datname='$db'")
+  exists=$("$PGBIN/psql" -h localhost -p "$PGPORT" -U postgres -d postgres -tAc "SELECT 1 FROM pg_database WHERE datname='$db'")
   if [ "$exists" != "1" ]; then
-    psql -h localhost -p "$PGPORT" -U postgres -d postgres -c "CREATE DATABASE $db" >/dev/null
+    "$PGBIN/psql" -h localhost -p "$PGPORT" -U postgres -d postgres -c "CREATE DATABASE $db" >/dev/null
   fi
 done
 
