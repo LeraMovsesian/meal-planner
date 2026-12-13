@@ -27,7 +27,7 @@ const recipe = (ings: { productId: number; gramsPerServing: number }[], over: Pa
   name: "Плов", cuisine: "узбекская", mealTypes: ["lunch"], servings: 4, cookedYieldGrams: 1200,
   activeMinutes: 30, totalMinutes: 90, equipmentAll: ["stove"], equipmentAny: [], kidFriendly: true, kidMinAge: null,
   fridgeDays: 3, freezable: false, reheat: "", photoUrl: null, sourceUrl: "", enabled: true,
-  ingredients: ings.map((i) => ({ ...i, optional: false, note: "" })), steps: ["Обжарить", "Варить"], ...over,
+  ingredients: ings.map((i) => ({ ...i, optional: false, note: "" })), steps: ["Обжарить на плите", "Варить"], ...over,
 });
 
 describe("recipes", () => {
@@ -39,7 +39,7 @@ describe("recipes", () => {
     expect(v?.checkStatus).toBe("ok");
     expect(v?.errors).toEqual([]);
     expect(v?.ingredients.map((i) => i.productName)).toEqual(["Рис", "Говядина"]);
-    expect(v?.steps).toEqual(["Обжарить", "Варить"]);
+    expect(v?.steps).toEqual(["Обжарить на плите", "Варить"]);
     expect(v?.nutrition.kcal).toBe(540);
     expect(v?.tags.diets).not.toContain("vegetarian");
     // resave replaces children

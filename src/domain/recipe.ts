@@ -1,4 +1,4 @@
-import { DIETS } from "@/db/enums";
+import { DIETS, LABELS } from "@/db/enums";
 import type { Allergen, Diet, Dislike, Equipment, MealType, Origin, Unit } from "@/db/enums";
 
 export type ProductFacts = {
@@ -57,6 +57,26 @@ export function nutritionPerServing(ings: IngredientInput[]): Nutrition {
   };
 }
 
+const ORIGIN_ALLERGEN: Partial<Record<Origin, Allergen>> = {
+  fish: "fish",
+  seafood: "seafood",
+  egg: "eggs",
+  honey: "honey",
+};
+
+/** Lowercase stems/synonyms by which a step text is considered to mention the equipment. */
+const EQUIPMENT_STEMS: Record<Equipment, string[]> = {
+  stove: ["плит", "огон", "конфорк", "кастрюл", "сковород", "сотейник"],
+  oven: ["духовк", "запек", "запеч"],
+  micro: ["микроволн", "свч"],
+  multicooker: ["мультивар"],
+  airfryer: ["аэрогрил", "аэрофрит"],
+  blender: ["блендер", "пюрир"],
+  steamer: ["пароварк", "на пару"],
+  grillpan: ["гриль"],
+  kazan: ["казан"],
+};
+
 export function deriveTags(ings: IngredientInput[]): {
   diets: Diet[];
   allergens: Allergen[];
@@ -69,6 +89,8 @@ export function deriveTags(ings: IngredientInput[]): {
   const dislikes = new Set<Dislike>();
   for (const p of products) {
     p.allergens.forEach((a) => allergens.add(a));
+    const fromOrigin = ORIGIN_ALLERGEN[p.origin];
+    if (fromOrigin) allergens.add(fromOrigin);
     p.dislikeTags.forEach((d) => dislikes.add(d));
     if (p.origin === "meat") dislikes.add("red_meat");
     if (p.containsPork) dislikes.add("pork");
@@ -128,6 +150,14 @@ export function checkRecipe(r: RecipeInput): string[] {
   }
 
   if (r.equipmentAll.length === 0 && r.equipmentAny.length === 0) errors.push("Техника не указана");
+  const text = r.steps.join("\n").toLowerCase();
+  const mentioned = (e: Equipment) => EQUIPMENT_STEMS[e].some((stem) => text.includes(stem));
+  for (const e of r.equipmentAll) {
+    if (!mentioned(e)) errors.push(`В шагах не упомянута техника: ${LABELS[e]}`);
+  }
+  if (r.equipmentAny.length > 0 && !r.equipmentAny.some(mentioned)) {
+    errors.push(`В шагах не упомянута ни одна техника из: ${r.equipmentAny.map((e) => LABELS[e]).join(", ")}`);
+  }
   if (!(r.cookedYieldGrams > 0)) errors.push("Выход готового блюда не указан");
   return errors;
 }

@@ -55,7 +55,7 @@ function recipe(over: Partial<RecipeInput>): RecipeInput {
     cookedYieldGrams: 300,
     equipmentAll: ["stove"],
     equipmentAny: [],
-    steps: ["Приготовить"],
+    steps: ["Готовить на плите до готовности"],
     ingredients: [ing(beef, 150), ing(rice, 70)],
     ...over,
   };
@@ -101,6 +101,61 @@ describe("deriveTags", () => {
     expect(t.diets).toContain("pescatarian");
     expect(t.diets).not.toContain("vegetarian");
     expect(t.pregnancySafe).toBe(true);
+  });
+});
+
+describe("deriveTags allergens from origin", () => {
+  it.each([
+    ["fish", "fish"],
+    ["seafood", "seafood"],
+    ["egg", "eggs"],
+    ["honey", "honey"],
+  ] as const)("origin %s yields allergen %s even without explicit allergens", (origin, allergen) => {
+    const t = deriveTags([ing(product({ name: "X", origin }), 50)]);
+    expect(t.allergens).toContain(allergen);
+  });
+
+  it("unions origin allergens with explicit ones without duplicates", () => {
+    const t = deriveTags([ing(salmon, 100), ing(curd, 100)]);
+    expect(t.allergens.filter((a) => a === "fish")).toHaveLength(1);
+    expect(t.allergens).toEqual(expect.arrayContaining(["fish", "lactose"]));
+  });
+
+  it("plant and meat origins add no allergens", () => {
+    expect(deriveTags([ing(rice, 70), ing(beef, 100)]).allergens).toEqual([]);
+  });
+});
+
+describe("checkRecipe equipment mentioned in steps", () => {
+  it("passes when all required equipment is mentioned via stem or synonym", () => {
+    const errs = checkRecipe(
+      recipe({ equipmentAll: ["stove", "oven"], steps: ["Обжарьте на сковороде", "Запеките в духовке 20 минут"] }),
+    );
+    expect(errs).toEqual([]);
+  });
+
+  it("fails for equipmentAll when one item is not mentioned", () => {
+    const errs = checkRecipe(recipe({ equipmentAll: ["stove", "oven"], steps: ["Обжарьте на сковороде"] }));
+    expect(errs).toContain("В шагах не упомянута техника: духовка");
+    expect(errs.some((e) => e.includes("плита"))).toBe(false);
+  });
+
+  it("passes for equipmentAny when at least one is mentioned", () => {
+    const errs = checkRecipe(
+      recipe({ equipmentAll: [], equipmentAny: ["kazan", "multicooker"], steps: ["Тушите в казане"] }),
+    );
+    expect(errs).toEqual([]);
+  });
+
+  it("fails for equipmentAny when none is mentioned", () => {
+    const errs = checkRecipe(
+      recipe({ equipmentAll: [], equipmentAny: ["kazan", "multicooker"], steps: ["Тушите 30 минут"] }),
+    );
+    expect(errs).toContain("В шагах не упомянута ни одна техника из: казан, мультиварка");
+  });
+
+  it("matching is case-insensitive", () => {
+    expect(checkRecipe(recipe({ equipmentAll: ["blender"], steps: ["Взбейте БЛЕНДЕРОМ"] }))).toEqual([]);
   });
 });
 
