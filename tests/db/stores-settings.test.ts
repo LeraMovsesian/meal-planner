@@ -22,6 +22,15 @@ describe("stores", () => {
   });
 });
 
+describe("store code immutability", () => {
+  it("upsertStore update does not change code", async () => {
+    const s = await upsertStore(db, { code: "alma", name: "Алма", priceMultiplier: 1, sortOrder: 1, active: true });
+    const u = await upsertStore(db, { id: s.id, code: "hacked", name: "Алма 2", priceMultiplier: 1, sortOrder: 1, active: true });
+    expect(u.code).toBe("alma");
+    expect(u.name).toBe("Алма 2");
+  });
+});
+
 describe("settings", () => {
   it("getSetting returns defaults when missing; setSetting persists promoBanner", async () => {
     const def = await getSetting(db, "promoBanner");

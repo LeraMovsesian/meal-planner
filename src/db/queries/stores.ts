@@ -22,7 +22,9 @@ export async function upsertStore(db: Db, input: StoreInput): Promise<Store> {
     const [row] = await db.insert(stores).values(values).returning();
     return row;
   }
-  const [row] = await db.update(stores).set(values).where(eq(stores.id, id)).returning();
+  // `code` is immutable after creation: prices and other data refer to it.
+  const { code: _code, ...updatable } = values;
+  const [row] = await db.update(stores).set(updatable).where(eq(stores.id, id)).returning();
   if (!row) throw new Error(`Store ${id} not found`);
   return row;
 }

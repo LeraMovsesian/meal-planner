@@ -10,6 +10,7 @@ import { requireAdmin } from "@/lib/require-admin";
 export type StoreFormState = { errors?: Record<string, string>; message?: string; ok?: boolean };
 
 const schema = z.object({
+  id: z.number().int().positive().optional(),
   code: z.string().regex(/^[a-z0-9_]+$/, "Только латиница в нижнем регистре, цифры и _"),
   name: z.string().trim().min(1, "Введите название"),
   priceMultiplier: z.number({ message: "Введите число" }).min(0.5, "От 0.5 до 2.0").max(2, "От 0.5 до 2.0"),
@@ -19,7 +20,9 @@ const schema = z.object({
 export async function saveStoreAction(_prev: StoreFormState, formData: FormData): Promise<StoreFormState> {
   await requireAdmin();
   const idRaw = String(formData.get("id") ?? "");
+  const id = idRaw === "" ? undefined : /^\d+$/.test(idRaw) ? Number(idRaw) : NaN;
   const parsed = schema.safeParse({
+    id,
     code: String(formData.get("code") ?? "").trim(),
     name: String(formData.get("name") ?? ""),
     priceMultiplier: parseNumber(String(formData.get("priceMultiplier") ?? "")) ?? undefined,
@@ -28,12 +31,12 @@ export async function saveStoreAction(_prev: StoreFormState, formData: FormData)
   if (!parsed.success) {
     const errors: Record<string, string> = {};
     for (const issue of parsed.error.issues) errors[String(issue.path[0])] ??= issue.message;
+    if (errors.id) return { message: "Некорректный идентификатор магазина" };
     return { errors };
   }
   try {
     await upsertStore(db, {
       ...parsed.data,
-      id: idRaw ? Number(idRaw) : undefined,
       active: formData.get("active") === "on",
     });
   } catch (e) {
@@ -43,5 +46,5 @@ export async function saveStoreAction(_prev: StoreFormState, formData: FormData)
     return { message: "Не удалось сохранить" };
   }
   revalidatePath("/admin/stores");
-  return { ok: true, message: idRaw ? "Сохранено" : "Магазин добавлен" };
+  return { ok: true, message: parsed.data.id !== undefined ? "Сохранено" : "Магазин добавлен" };
 }
